@@ -1,9 +1,11 @@
 # fedimintcard.org
 
-The one-page site for Fedimint Card, an experimental JavaCard that holds the spend keys for
+The website for Fedimint Card, an experimental JavaCard that holds the spend keys for
 Fedimint ecash notes and pays by tap.
 
-`dist/` is the whole site (the home page, `/support` and `/privacy`, sharing `assets/site.css`): plain HTML and CSS, no scripts and no analytics. It is served by a
+The seven public pages and the 404 page are static HTML in `dist/`. Downloads and Fund also use JavaScript for their interactive controls. Edit the shared header and footer in `scripts/navigation.html`, then run `python3 scripts/sync-navigation.py`. Use `python3 scripts/sync-navigation.py --check` to check all eight copies.
+
+It is served by a
 Cloudflare Worker with static assets (`wrangler.jsonc`). `worker.js` runs only for `/film/*`: it
 answers byte-range requests with 206, which Safari and iOS need to play video, and Workers Caching
 keeps the full file at the edge. Put showcase films in `dist/film/`. It is the same setup as

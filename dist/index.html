@@ -20,76 +20,106 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/Figtree-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=4">
+<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/home.css">
+<link rel="stylesheet" href="/assets/navigation.css?v=1">
 </head>
 <body>
 <div class="wrap">
 
-<header class="top">
-  <a class="lock" href="/" aria-label="Fedimint Card home"><img src="/assets/mark.svg" alt="" width="34" height="26"><span><b>fedimint</b>card</span></a>
-  <nav aria-label="Main"><a href="/#buy">Get cards</a><a href="/downloads">Downloads</a><a href="/developers">Developers</a><a href="/fund">Fund</a></nav>
-  <span class="status">Experimental prototype</span>
-</header>
-
-<main>
-<div class="hero">
-  <div>
-    <h1>Fedimint ecash on a card.</h1>
-    <p>Fedimint Card puts the spend keys for Fedimint ecash on a contactless chip. You tap the card at a till and type its PIN, and the card signs the payment itself. It is an experimental prototype, tested with small amounts on one federation.</p>
-    <p><a href="/downloads">Get the POS app and Card 4.0 till</a></p>
+<!-- site header -->
+<a class="site-skip" href="#main">Skip to main content</a>
+<header class="site-mast">
+  <div class="site-shell-inner">
+    <div class="site-bar">
+      <a class="site-brand" href="/" aria-current="page" aria-label="Fedimint Card home"><span class="site-chip" aria-hidden="true"></span><span><strong>fedimint</strong>card</span></a>
+      <nav class="site-desktop" aria-label="Main"><a href="/downloads">Downloads</a> <a href="/#buy">Get cards</a> <a href="/community">Community</a> <a href="/developers">Developers</a> <a href="/fund">Fund</a> <a href="/support">Support</a></nav>
+      <a class="site-shortcut" href="/downloads">Downloads</a>
+    </div>
+    <details class="site-menu">
+      <summary>Menu<span class="site-chevron" aria-hidden="true"></span></summary>
+      <nav aria-label="Main"><a href="/#buy">Get cards</a> <a href="/community">Community</a> <a href="/developers">Developers</a> <a href="/fund">Fund</a> <a href="/support">Support</a></nav>
+    </details>
   </div>
-  <div class="cards" aria-label="The front and back of a Fedimint Card">
-    <img class="back" src="/assets/card-back.webp" alt="Back of the card: a signature panel, a QR code to fedimintcard.org and a short description" width="1200" height="759">
-    <img class="front" src="/assets/card-front.webp" alt="Front of the card: the fedimintcard logo, a gold chip and the words Fedimint ecash card" width="1200" height="759">
+</header>
+<!-- end site header -->
+
+<main class="home" id="main" tabindex="-1">
+<div class="hero">
+  <div class="hero-copy">
+    <p class="home-edition">Card 4.0</p>
+    <h1>Fedimint ecash <span>on a card.</span></h1>
+    <p class="home-intro">Enter your PIN and tap to pay. The contactless chip holds the spend keys for your Fedimint ecash and signs each payment.</p>
+    <div class="home-actions">
+      <a class="home-primary" href="/downloads">Get the apps and till</a>
+      <a class="home-secondary" href="#buy">Find blank cards</a>
+    </div>
+    <p class="home-limits">Experimental prototype tested on one federation. Keep only small amounts on a card. <a href="#risks">Read the risks</a>.</p>
+  </div>
+  <div class="card-stage">
+    <div class="cards">
+      <img class="back" src="/assets/card-back.webp" alt="Back of the card with a signature panel and a QR code for fedimintcard.org" width="1200" height="759">
+      <img class="front" src="/assets/card-front.webp" alt="Blue Fedimint ecash card with its gold chip and contactless symbol" width="1200" height="759" fetchpriority="high">
+    </div>
   </div>
 </div>
 
-<section id="film" aria-labelledby="film-title">
-  <h2 id="film-title">See it work</h2>
-  <p class="sub">A till tops up the card by Lightning. The holder types the PIN, taps the card, and the card signs the payment.</p>
+<section id="film" class="film-layout" aria-labelledby="film-title">
+  <div class="film-copy">
+    <h2 id="film-title">See a card payment</h2>
+    <p class="sub">Follow a Lightning top-up and a 700-sat purchase at the till.</p>
+    <p class="film-duration">56 seconds · Music and sound effects</p>
+    <details class="film-description">
+      <summary>Read the video description</summary>
+      <p>The card creates its spend keys on the chip and gets a PIN. A Lightning wallet pays the top-up invoice. When the holder taps, the federation issues ecash to the card’s keys.</p>
+      <p>For the purchase, the holder enters the PIN and taps again. The card signs the notes, the federation’s guardians check the signatures, and the till shows 700 sats paid. The change goes back to the card.</p>
+    </details>
+  </div>
   <figure class="film">
-    <video controls playsinline preload="metadata" poster="/film/fedimint-card-film-3-poster.jpg" aria-label="Fedimint Card film, 56 seconds. The card makes its keys on the chip and gets a PIN. At a till, a Lightning wallet pays the top-up invoice, the card is tapped, and the federation issues ecash notes to keys on the card. To pay, the holder types the PIN on the till's PIN pad and taps the card. The card signs each note it spends, the federation's guardians check the signatures, the till shows Paid 700 sats, and the change goes back to the card.">
+    <video controls playsinline preload="metadata" poster="/film/fedimint-card-film-3-poster.jpg" aria-label="Fedimint Card top-up and payment demo">
       <source src="/film/fedimint-card-film-3-720.mp4" type="video/mp4" media="(max-width: 800px)">
       <source src="/film/fedimint-card-film-3.mp4" type="video/mp4">
+      <track kind="captions" srclang="en" label="English" src="/film/fedimint-card-film-3-en.vtt">
+      <a href="/film/fedimint-card-film-3.mp4">Watch the payment demo</a>
     </video>
-    <figcaption>56 seconds, with sound. The prototype demonstrates a Lightning top-up followed by a card payment.</figcaption>
   </figure>
 </section>
 
 <section id="how">
   <h2>How a payment works</h2>
-  <p class="sub">The card does one job: it signs with keys that were made on its chip, after its PIN. The till, the card registry and the federation do everything else.</p>
+  <p class="sub">The card, the till, the registry and the federation each handle a different part of the payment.</p>
   <ol class="steps">
     <li><h3>Set up the card</h3><p>An operator's phone sets up a blank card in one tap. The chip makes its own spend keys, and the card gets a PIN of 4 to 8 digits.</p></li>
     <li><h3>Load it at a till</h3><p>Review the card credit, fixed top-up fee and total on the POS. Pay the Lightning invoice and tap the card to load the agreed amount.</p></li>
-    <li><h3>Tap and type the PIN</h3><p>The till builds the payment, and the card signs it after the PIN is typed on the till's phone. The card signs for the notes used in the purchase.</p></li>
+    <li><h3>Enter the PIN and tap</h3><p>The till builds the payment. You enter the PIN on the merchant’s phone and tap the card, which signs for the notes used in the purchase.</p></li>
     <li><h3>The federation settles</h3><p>The guardians check the signature and mark the notes spent. Change goes back to fresh keys on the card in the same transaction.</p></li>
   </ol>
 </section>
 
 <section id="buy" aria-labelledby="buy-title">
-  <p class="kicker">Cards / NXP J3R180</p>
-  <h2 id="buy-title">Where to get cards</h2>
-  <p class="sub">The Fedimint Card applet runs on NXP J3R180 cards (JCOP 4, Java Card 3.0.5) with contact and contactless interfaces, the same cards Cashu Card uses. Choose blank cards compatible with the Setup app, then set them up with the Fedimint Card Setup app (<a href="https://play.google.com/store/apps/details?id=org.fedimintcard.provisioner">Google Play</a>, <a href="https://testflight.apple.com/join/w7GBYdvT">TestFlight</a>) or <a href="/developers#try">install the applet from a computer</a>.</p>
+  <h2 id="buy-title">Where to get blank cards</h2>
+  <p class="sub">Look for a dual-interface NXP J3R180 (JCOP 4, Java Card 3.0.5). It works with a desk reader or a contactless phone. Cashu Card uses the same hardware.</p>
   <div class="buy">
     <article>
-      <p class="tier">01 / For testing</p>
       <h3>A few blank cards</h3>
-      <p>This listing describes the dual-interface cards. A few cards are enough to try the applet with a phone or a desk reader.</p>
+      <p>A small pack is enough to try Setup with an NFC phone or install the applet from a desk reader.</p>
       <ul class="facts"><li>Packs of 2 or 5</li><li>About $9 a card</li><li>Ships from Amazon</li></ul>
       <a class="go" href="https://www.amazon.com/dp/B0HD7Z44HJ">See the 5-pack on Amazon <span aria-hidden="true">↗</span></a>
     </article>
     <article>
-      <p class="tier">02 / In bulk</p>
-      <h3>Blank cards by the hundred</h3>
+      <h3>Buying in bulk</h3>
       <p>Two suppliers list dual-interface J3R180 cards for volume orders. CardLogix quotes larger orders from California, and Feitian publishes its price breaks on Alibaba.</p>
       <dl class="vendors">
-        <div><dt>CardLogix</dt><dd>$11.95 a card list price, with volume quotes. Ships from California.</dd><dd><a class="go" href="https://www.cardlogix.com/product/nxp-jcop-4-java-card-3-0-5-classic/">Get a quote <span aria-hidden="true">↗</span></a></dd></div>
+        <div><dt>CardLogix</dt><dd>$11.95 a card list price, with volume quotes. Ships from California.</dd><dd><a class="go" href="https://www.cardlogix.com/product/nxp-jcop-4-secid-java-card-3-0-5-classic-j2r180-j3r180/">Get a quote <span aria-hidden="true">↗</span></a></dd></div>
         <div><dt>Feitian on Alibaba</dt><dd>$7.89 a card from 100 and $5.69 from 500. Sold from Beijing.</dd><dd><a class="go" href="https://www.alibaba.com/product-detail/JCOP4-P71-Dual-Interface-Support-SHA_62572399362.html">See it on Alibaba <span aria-hidden="true">↗</span></a></dd></div>
       </dl>
     </article>
   </div>
-  <p class="asof">Prices are as listed on 23 October 2026. To bring cards to a whole community, read <a href="/community">the community guide</a>.</p>
+  <p class="asof">Supplier prices as of 23 October 2026.</p>
+  <div class="buy-setup">
+    <h3>Once you have the cards</h3>
+    <p>Use the Setup app on <a href="https://play.google.com/store/apps/details?id=org.fedimintcard.provisioner">Google Play</a> or <a href="https://testflight.apple.com/join/w7GBYdvT">TestFlight</a>, or <a href="/developers#try">install the applet from a computer</a>. For a community rollout, follow the <a href="/community">pilot guide</a>.</p>
+  </div>
 </section>
 
 <section id="risks" aria-labelledby="risks-title">
@@ -117,10 +147,20 @@
 </section>
 </main>
 
-<footer>
-  <p>Fedimint Card is an independent open source project built on the Fedimint protocol, released under the <a href="https://github.com/fedimintcard/fedimintcard/blob/main/LICENSE">MIT License</a>. Contact: <a href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a></p>
-  <nav aria-label="Site"><a href="/#risks">Risks</a><a href="/community">Communities</a><a href="/developers">Developers</a><a href="/support">Support</a><a href="/fund">Fund</a><a href="/privacy">Privacy</a><a href="https://github.com/fedimintcard">GitHub</a></nav>
+<!-- site footer -->
+<footer class="site-foot">
+  <div class="site-shell-inner">
+    <div class="site-foot-top">
+      <a class="site-brand" href="/" aria-current="page" aria-label="Fedimint Card home"><span class="site-chip" aria-hidden="true"></span><span><strong>fedimint</strong>card</span></a>
+      <nav aria-label="Footer"><a href="/downloads">Downloads</a> <a href="/#buy">Get cards</a> <a href="/community">Community</a> <a href="/developers">Developers</a> <a href="/fund">Fund</a> <a href="/support">Support</a> <a href="/privacy">Privacy</a></nav>
+    </div>
+    <div class="site-foot-meta">
+      <p>Independent open source software built on Fedimint.</p>
+      <nav aria-label="Project information"><a href="/#risks">Experimental software</a> <a href="https://github.com/fedimintcard">GitHub</a> <a href="https://github.com/fedimintcard/fedimintcard/blob/main/LICENSE">MIT license</a> <a href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a></nav>
+    </div>
+  </div>
 </footer>
+<!-- end site footer -->
 
 </div>
 </body>

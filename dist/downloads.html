@@ -20,25 +20,35 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/Figtree-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=4">
-<link rel="stylesheet" href="/assets/downloads.css?v=1">
+<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/downloads.css?v=2">
 <script src="/assets/downloads.js?v=1" defer></script>
+<link rel="stylesheet" href="/assets/navigation.css?v=1">
 </head>
-<body class="downloads">
-<a class="skip-download" href="#main">Skip to downloads</a>
-<header class="mast">
-  <div class="rail mast-line">
-    <a class="wordmark" href="/" aria-label="Fedimint Card home"><img src="/assets/mark-on-paper.svg" width="33" height="26" alt=""><span><strong>fedimint</strong>card</span></a>
-    <nav aria-label="Main"><a href="/#buy">Get cards</a><a href="/downloads" aria-current="page">Downloads</a><a href="/developers">Developers</a><a href="/fund">Fund</a></nav>
+<body class="downloads shell-paper">
+<!-- site header -->
+<a class="site-skip" href="#main">Skip to main content</a>
+<header class="site-mast">
+  <div class="site-shell-inner">
+    <div class="site-bar">
+      <a class="site-brand" href="/" aria-label="Fedimint Card home"><span class="site-chip" aria-hidden="true"></span><span><strong>fedimint</strong>card</span></a>
+      <nav class="site-desktop" aria-label="Main"><a href="/downloads" aria-current="page">Downloads</a> <a href="/#buy">Get cards</a> <a href="/community">Community</a> <a href="/developers">Developers</a> <a href="/fund">Fund</a> <a href="/support">Support</a></nav>
+      <a class="site-shortcut" href="/downloads" aria-current="page">Downloads</a>
+    </div>
+    <details class="site-menu">
+      <summary>Menu<span class="site-chevron" aria-hidden="true"></span></summary>
+      <nav aria-label="Main"><a href="/#buy">Get cards</a> <a href="/community">Community</a> <a href="/developers">Developers</a> <a href="/fund">Fund</a> <a href="/support">Support</a></nav>
+    </details>
   </div>
 </header>
-<main class="rail" id="main">
+<!-- end site header -->
+<main class="rail" id="main" tabindex="-1">
   <div class="lead">
     <div>
       <p class="edition">Fedimint Card 4.0</p>
       <h1>Downloads</h1>
     </div>
-    <a class="text-link release-link" href="https://github.com/fedimintcard/fedimintcard/releases/tag/till-v0.1.0">Release notes <span aria-hidden="true">↗</span></a>
+    <a class="text-link release-link" href="https://github.com/fedimintcard/fedimintcard/releases/tag/till-v0.1.0">Release notes <span class="link-arrow arrow-external" aria-hidden="true"></span></a>
   </div>
   <nav class="product-picks" data-picker="product" aria-label="Choose a product">
     <a id="tab-pos" href="#pos">POS app</a><a id="tab-till" href="#till">Merchant till</a><a id="tab-setup" href="#setup">Card Setup</a>
@@ -54,12 +64,12 @@
         </nav>
         <div id="pos-android" class="choice" data-pane>
           <p class="build"><span class="fallback-platform">Android · </span>Version 1.1.0 <span>·</span> Build 9</p>
-          <a class="primary" href="https://play.google.com/store/apps/details?id=org.fedimintcard.pos">Get it on Google Play <span aria-hidden="true">↗</span></a>
+          <a class="primary" href="https://play.google.com/store/apps/details?id=org.fedimintcard.pos">Get it on Google Play <span class="link-arrow arrow-external" aria-hidden="true"></span></a>
           <span class="channel-note"><a href="https://github.com/fedimintcard/fedimintcard/releases/download/till-v0.1.0/FedimintCard-POS-1.1.0-8.apk">Download GitHub APK (build 8, 9.1 MB)</a> · <a href="https://github.com/fedimintcard/fedimintcard/releases/download/till-v0.1.0/FedimintCard-POS-1.1.0-8.apk.sha256">SHA-256 checksum</a></span>
         </div>
         <div id="pos-ios" class="choice" data-pane>
           <p class="build"><span class="fallback-platform">iPhone · </span>iOS beta <span>·</span> TestFlight</p>
-          <a class="primary" href="https://testflight.apple.com/join/X5r1fege">Open TestFlight <span aria-hidden="true">↗</span></a>
+          <a class="primary" href="https://testflight.apple.com/join/X5r1fege">Open TestFlight <span class="link-arrow arrow-external" aria-hidden="true"></span></a>
           <span class="channel-note">For card top-ups, look for <strong>Review top-up</strong> in POS.</span>
         </div>
       </div>
@@ -69,8 +79,8 @@
       <h3>Using the POS app</h3>
       <div class="questions">
         <details><summary>How do I update my Android POS?</summary><p>Use the same download channel to keep your app data and till pairing. If you installed POS from Google Play, update it there. If you installed the signed GitHub APK, use the APK from the GitHub release.</p></details>
-        <details><summary>How do I pair my phone?</summary><p>Open phone pairing in Till admin. On the phone, open <strong>Settings → Pair with till</strong> and scan the code. Connect once while online to fetch the offline kit. <a href="#till">Get the merchant till →</a></p></details>
-        <details id="top-ups"><summary>How does the first top-up work?</summary><p>A new till can start with an empty wallet. In POS, choose <strong>Review top-up</strong> to see the card credit, fixed fee and total before paying one Lightning invoice. Tap the card to load the agreed amount. Any fee left after costs stays with the merchant. The sending wallet may charge a routing fee. <a href="https://github.com/fedimintcard/fedimintcard/blob/e17eb1b21790f92d7134aa1f06d41f621fd733e0/docs/TOPUP.md">Top-up guide ↗</a></p></details>
+        <details><summary>How do I pair my phone?</summary><p>Open phone pairing in Till admin. On the phone, open <strong>Settings › Pair with till</strong> and scan the code. Connect once while online to fetch the offline kit. <a href="#till">Get the merchant till <span class="link-arrow arrow-next" aria-hidden="true"></span></a></p></details>
+        <details id="top-ups"><summary>How does the first top-up work?</summary><p>A new till can start with an empty wallet. In POS, choose <strong>Review top-up</strong> to see the card credit, fixed fee and total before paying one Lightning invoice. Tap the card to load the agreed amount. Any fee left after costs stays with the merchant. The sending wallet may charge a routing fee. <a href="https://github.com/fedimintcard/fedimintcard/blob/e17eb1b21790f92d7134aa1f06d41f621fd733e0/docs/TOPUP.md">Top-up guide <span class="link-arrow arrow-external" aria-hidden="true"></span></a></p></details>
       </div>
     </div>
   </section>
@@ -86,12 +96,12 @@
         <div id="till-startos" class="choice" data-pane>
           <p class="build"><span class="fallback-platform">StartOS · </span>Till 0.1.0 <span>·</span> Revision 12</p>
           <p class="control-label">Choose your server’s processor</p>
-          <div class="action-pair"><a class="primary" href="https://github.com/fedimintcard/fedimintcard/releases/download/till-v0.1.0/fedimintcard-till-0.1.0-12-x86_64.s9pk">Intel / AMD <span aria-hidden="true">↓</span></a><a class="alternate" href="https://github.com/fedimintcard/fedimintcard/releases/download/till-v0.1.0/fedimintcard-till-0.1.0-12-aarch64.s9pk">ARM64 <span aria-hidden="true">↓</span></a></div>
+          <div class="action-pair"><a class="primary" href="https://github.com/fedimintcard/fedimintcard/releases/download/till-v0.1.0/fedimintcard-till-0.1.0-12-x86_64.s9pk">Intel / AMD <span class="link-arrow arrow-down" aria-hidden="true"></span></a><a class="alternate" href="https://github.com/fedimintcard/fedimintcard/releases/download/till-v0.1.0/fedimintcard-till-0.1.0-12-aarch64.s9pk">ARM64 <span class="link-arrow arrow-down" aria-hidden="true"></span></a></div>
           <a class="companion" href="https://github.com/fedimintcard/fedimintcard/releases/download/till-v0.1.0/SHA256SUMS">Package checksums</a>
         </div>
         <div id="till-docker" class="choice" data-pane>
           <p class="build"><span class="fallback-platform">Docker · </span>Till 0.1.0 <span>·</span> Linux amd64 / arm64</p>
-          <a class="primary" href="https://github.com/fedimintcard/fedimintcard/blob/e17eb1b21790f92d7134aa1f06d41f621fd733e0/docs/TILL-DOCKER.md">Install with Docker <span aria-hidden="true">↗</span></a>
+          <a class="primary" href="https://github.com/fedimintcard/fedimintcard/blob/e17eb1b21790f92d7134aa1f06d41f621fd733e0/docs/TILL-DOCKER.md">Install with Docker <span class="link-arrow arrow-external" aria-hidden="true"></span></a>
           <span class="channel-note"><code>ghcr.io/fedimintcard/till:0.1.0</code></span>
         </div>
       </div>
@@ -101,7 +111,8 @@
       <h3>Setting up the till</h3>
       <div class="questions">
         <details><summary>Which cards and registry do I need?</summary><p>Use Card 4.x and a Card 4.0 registry that supports your federation’s Bitcoin mint, v1 or v2. Confirm support with your operator before joining or issuing cards. The till defaults to <code>registry.fedimintcard.org</code>. Choose the same registry and federation in Setup and on the till. Keep a compatible till available for older cards.</p></details>
-        <details><summary>How do I install or update on StartOS?</summary><p>Choose x86_64 for Intel or AMD and aarch64 for ARM64. For an update, back up the existing service and sideload the matching package over it. Start the service, open Till admin and check that your wallet and phone pairing open. <a href="https://github.com/bobodread876/fedimintcard-till-startos/blob/main/instructions.md">StartOS merchant guide ↗</a></p></details>
+        <details><summary>How do I install or update on StartOS?</summary><p>Choose x86_64 for Intel or AMD and aarch64 for ARM64. For an update, back up the existing service and sideload the matching package over it. Start the service, open Till admin and check that your wallet and phone pairing open. <a href="https://github.com/bobodread876/fedimintcard-till-startos/blob/main/instructions.md">StartOS merchant guide <span class="link-arrow arrow-external" aria-hidden="true"></span></a></p></details>
+        <details id="till-backup"><summary>How do I back up the till?</summary><p>Reconnect each POS phone and wait for its pending payments to sync. On StartOS, back up the till service. For Docker, follow the <a href="https://github.com/fedimintcard/fedimintcard/blob/e17eb1b21790f92d7134aa1f06d41f621fd733e0/docs/TILL-DOCKER.md#backup-and-restore">backup and restore instructions</a> for the wallet volume and admin credential.</p></details>
       </div>
     </div>
   </section>
@@ -116,11 +127,11 @@
         </nav>
         <div id="setup-android" class="choice" data-pane>
           <p class="build"><span class="fallback-platform">Android · </span>Version 1.1.0 <span>·</span> Build 17</p>
-          <a class="primary" href="https://play.google.com/store/apps/details?id=org.fedimintcard.provisioner">Get it on Google Play <span aria-hidden="true">↗</span></a>
+          <a class="primary" href="https://play.google.com/store/apps/details?id=org.fedimintcard.provisioner">Get it on Google Play <span class="link-arrow arrow-external" aria-hidden="true"></span></a>
         </div>
         <div id="setup-ios" class="choice" data-pane>
           <p class="build"><span class="fallback-platform">iPhone · </span>Issuer beta <span>·</span> TestFlight</p>
-          <a class="primary" href="https://testflight.apple.com/join/w7GBYdvT">Open TestFlight <span aria-hidden="true">↗</span></a>
+          <a class="primary" href="https://testflight.apple.com/join/w7GBYdvT">Open TestFlight <span class="link-arrow arrow-external" aria-hidden="true"></span></a>
           <span class="channel-note">Check the build offered in TestFlight.</span>
         </div>
       </div>
@@ -130,15 +141,24 @@
       <h3>Before issuing cards</h3>
       <div class="questions">
         <details><summary>Which registry should I select?</summary><p>Ask your issuer which registry supports Card 4.0 and your federation’s mint. Choose the matching <strong>Test</strong> or <strong>Live</strong> registry in Setup and confirm the app build supports Card 4.0 before preparing cards.</p></details>
-        <details><summary>How do I approve a till?</summary><p>Open <strong>Settings → Tills → Add a till</strong>. Scan the registry claim QR from the merchant till and check its name before approving it. <a href="https://github.com/fedimintcard/fedimintcard/blob/e17eb1b21790f92d7134aa1f06d41f621fd733e0/docs/TILL-CLAIM.md">Till pairing guide ↗</a></p></details>
+        <details><summary>How do I approve a till?</summary><p>Open <strong>Settings › Tills › Add a till</strong>. Scan the registry claim QR from the merchant till and check its name before approving it. <a href="https://github.com/fedimintcard/fedimintcard/blob/e17eb1b21790f92d7134aa1f06d41f621fd733e0/docs/TILL-CLAIM.md">Till pairing guide <span class="link-arrow arrow-external" aria-hidden="true"></span></a></p></details>
       </div>
     </div>
   </section>
 </main>
-<footer class="download-foot">
-  <div class="rail foot-line"><a class="wordmark small" href="/" aria-label="Fedimint Card home"><img src="/assets/mark-on-paper.svg" alt="" width="24" height="19"><span><strong>fedimint</strong>card</span></a>
-  <nav aria-label="Site"><a href="/#buy">Get cards</a><a href="/community">Communities</a><a href="/fund">Fund</a><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="https://github.com/fedimintcard">GitHub ↗</a></nav></div>
-  <div class="rail foot-meta"><a href="/#risks">Experimental software</a><span aria-hidden="true">·</span><a href="https://github.com/fedimintcard/fedimintcard/blob/main/LICENSE">MIT license</a><span aria-hidden="true">·</span><a href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a></div>
+<!-- site footer -->
+<footer class="site-foot">
+  <div class="site-shell-inner">
+    <div class="site-foot-top">
+      <a class="site-brand" href="/" aria-label="Fedimint Card home"><span class="site-chip" aria-hidden="true"></span><span><strong>fedimint</strong>card</span></a>
+      <nav aria-label="Footer"><a href="/downloads" aria-current="page">Downloads</a> <a href="/#buy">Get cards</a> <a href="/community">Community</a> <a href="/developers">Developers</a> <a href="/fund">Fund</a> <a href="/support">Support</a> <a href="/privacy">Privacy</a></nav>
+    </div>
+    <div class="site-foot-meta">
+      <p>Independent open source software built on Fedimint.</p>
+      <nav aria-label="Project information"><a href="/#risks">Experimental software</a> <a href="https://github.com/fedimintcard">GitHub</a> <a href="https://github.com/fedimintcard/fedimintcard/blob/main/LICENSE">MIT license</a> <a href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a></nav>
+    </div>
+  </div>
 </footer>
+<!-- end site footer -->
 </body>
 </html>

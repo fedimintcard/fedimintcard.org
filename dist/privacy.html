@@ -20,41 +20,76 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/Figtree-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=4">
+<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/help.css?v=1">
+<link rel="stylesheet" href="/assets/navigation.css?v=1">
 </head>
 <body>
 <div class="wrap">
 
-<header class="top">
-  <a class="lock" href="/" aria-label="Fedimint Card home"><img src="/assets/mark.svg" alt="" width="34" height="26"><span><b>fedimint</b>card</span></a>
-  <nav aria-label="Main"><a href="/#buy">Get cards</a><a href="/downloads">Downloads</a><a href="/developers">Developers</a><a href="/fund">Fund</a></nav>
-  <span class="status">Experimental prototype</span>
+<!-- site header -->
+<a class="site-skip" href="#main">Skip to main content</a>
+<header class="site-mast">
+  <div class="site-shell-inner">
+    <div class="site-bar">
+      <a class="site-brand" href="/" aria-label="Fedimint Card home"><span class="site-chip" aria-hidden="true"></span><span><strong>fedimint</strong>card</span></a>
+      <nav class="site-desktop" aria-label="Main"><a href="/downloads">Downloads</a> <a href="/#buy">Get cards</a> <a href="/community">Community</a> <a href="/developers">Developers</a> <a href="/fund">Fund</a> <a href="/support">Support</a></nav>
+      <a class="site-shortcut" href="/downloads">Downloads</a>
+    </div>
+    <details class="site-menu">
+      <summary>Menu<span class="site-chevron" aria-hidden="true"></span></summary>
+      <nav aria-label="Main"><a href="/#buy">Get cards</a> <a href="/community">Community</a> <a href="/developers">Developers</a> <a href="/fund">Fund</a> <a href="/support">Support</a></nav>
+    </details>
+  </div>
 </header>
+<!-- end site header -->
 
-<main class="doc">
-<p class="eyebrow">Experimental / Privacy</p>
-<h1>Privacy policy</h1>
-<p class="lede">What fedimintcard.org and the card registry collect, why, and how to reach us about it.</p>
-<ul class="facts" aria-label="At a glance"><li>Island Bitcoin LLC</li><li>No cookies</li><li>No tracking</li><li>Registry sees card balances</li><li>25 Nov 2026</li></ul>
-
-<section>
+<main class="help-page policy" id="main" tabindex="-1">
+  <div class="help-cover">
+    <div class="help-intro">
+      <h1>Privacy policy</h1>
+      <p class="help-lead">What fedimintcard.org and the card registry collect, why, and how to reach us about it.</p>
+      <p class="policy-date">Effective <time datetime="2026-11-25">25 November 2026</time></p>
+    </div>
+    <dl class="policy-summary">
+      <div><dt>Operator</dt><dd>Island Bitcoin LLC</dd></div>
+      <div><dt>Website</dt><dd>Short-lived request logs</dd></div>
+      <div><dt>Hosted registry</dt><dd>Sees card balances and payment history</dd></div>
+    </dl>
+  </div>
+  <div class="policy-layout">
+    <nav class="policy-index" aria-labelledby="policy-index-title">
+      <h2 id="policy-index-title">On this page</h2>
+      <ul>
+        <li><a href="#coverage">Who this covers</a></li>
+        <li><a href="#website">Website</a></li>
+        <li><a href="#email">Email</a></li>
+        <li><a href="#registry">Card registry</a></li>
+        <li><a href="#tills">Tills and wallets</a></li>
+        <li><a href="#sharing">Sharing</a></li>
+        <li><a href="#choices">Your choices</a></li>
+        <li><a href="#changes">Changes</a></li>
+      </ul>
+    </nav>
+    <div class="policy-body">
+    <section id="coverage">
   <h2>Who this covers</h2>
   <p>Island Bitcoin LLC runs fedimintcard.org, the hi@fedimintcard.org mailbox and the hosted card registry at registry.fedimintcard.org. This policy covers all three. Write to <a href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a> with any privacy question or request.</p>
   <p>Fedimint Card is an open source project. Anyone can run the card software, a till or a wallet themselves, and a copy run by someone else follows that operator's own policy.</p>
 </section>
 
-<section>
+    <section id="website">
   <h2>fedimintcard.org</h2>
   <p>The site runs on Cloudflare Workers. For each request, Cloudflare records the time, the page asked for, your IP address and your browser's user agent. We use these logs to keep the site running and to fix problems, and Cloudflare keeps them for a short period.</p>
   <p>The site sets no cookies and loads no analytics, advertising or third-party scripts. Its fonts, images and film come from fedimintcard.org itself.</p>
 </section>
 
-<section>
+    <section id="email">
   <h2>Email</h2>
   <p>When you write to hi@fedimintcard.org, we keep your message, your address and our reply so we can answer you and follow up. The mailbox is hosted by Proton.</p>
 </section>
 
-<section>
+    <section id="registry">
   <h2>The card registry</h2>
   <p>Setup records each card with the operator’s registry. Island Bitcoin LLC operates the hosted registry at registry.fedimintcard.org. When a card is tapped, the till asks the registry for the card's notes, and after each payment or top-up it writes the result back.</p>
   <p>For each card, the registry stores:</p>
@@ -72,32 +107,44 @@
   <p>The project plans to store each card's notes encrypted with a key that only the card can release. Once that ships, the registry will no longer see balances or payment amounts, and this page will say so.</p>
 </section>
 
-<section>
+    <section id="tills">
   <h2>Tills, wallets and federations</h2>
   <p>A Fedimint Card keeps its spend keys on its own chip. Tills, wallets and Fedimint federations run by other people follow their own policies. The federation sees the amount and time of each payment.</p>
   <p>A merchant's POS phone can take a card payment while it cannot reach the till it is paired with. The phone keeps that payment, with the card's ID, the amount and the card's signatures, in the app's private storage, left out of backups, until it reaches the till again and hands it over. The till then reports the payment to the registry as above.</p>
 </section>
 
-<section>
+    <section id="sharing">
   <h2>Sharing</h2>
   <p>We sell no personal information. We share it with the services that run these for us, which are Cloudflare (hosting for the site and the registry, and registry backups) and Proton (email), and when the law requires it.</p>
 </section>
 
-<section>
+    <section id="choices">
   <h2>Your choices</h2>
   <p>You can ask what we hold about you, ask us to correct it, or ask us to delete it, at <a href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a>. We answer within 30 days.</p>
 </section>
 
-<section>
+    <section id="changes">
   <h2>Changes</h2>
   <p>Effective 25 November 2026. This revision identifies Island Bitcoin LLC as the operator of the hosted card registry. The version dated 5 November 2026 did not say that a POS phone keeps payments it takes while it cannot reach its till. The version dated 27 October 2026 said we received no data about cards or payments; that stopped being true when the registry began holding card records. When this policy changes, the new version is posted here with its date.</p>
 </section>
+    </div>
+  </div>
 </main>
 
-<footer>
-  <p>Fedimint Card is an independent open source project built on the Fedimint protocol, released under the <a href="https://github.com/fedimintcard/fedimintcard/blob/main/LICENSE">MIT License</a>. Contact: <a href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a></p>
-  <nav aria-label="Site"><a href="/#risks">Risks</a><a href="/community">Communities</a><a href="/developers">Developers</a><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="https://github.com/fedimintcard">GitHub</a></nav>
+<!-- site footer -->
+<footer class="site-foot">
+  <div class="site-shell-inner">
+    <div class="site-foot-top">
+      <a class="site-brand" href="/" aria-label="Fedimint Card home"><span class="site-chip" aria-hidden="true"></span><span><strong>fedimint</strong>card</span></a>
+      <nav aria-label="Footer"><a href="/downloads">Downloads</a> <a href="/#buy">Get cards</a> <a href="/community">Community</a> <a href="/developers">Developers</a> <a href="/fund">Fund</a> <a href="/support">Support</a> <a href="/privacy" aria-current="page">Privacy</a></nav>
+    </div>
+    <div class="site-foot-meta">
+      <p>Independent open source software built on Fedimint.</p>
+      <nav aria-label="Project information"><a href="/#risks">Experimental software</a> <a href="https://github.com/fedimintcard">GitHub</a> <a href="https://github.com/fedimintcard/fedimintcard/blob/main/LICENSE">MIT license</a> <a href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a></nav>
+    </div>
+  </div>
 </footer>
+<!-- end site footer -->
 
 </div>
 </body>

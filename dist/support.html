@@ -20,57 +20,77 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/Figtree-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=4">
+<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/help.css?v=1">
+<link rel="stylesheet" href="/assets/navigation.css?v=1">
 </head>
 <body>
 <div class="wrap">
 
-<header class="top">
-  <a class="lock" href="/" aria-label="Fedimint Card home"><img src="/assets/mark.svg" alt="" width="34" height="26"><span><b>fedimint</b>card</span></a>
-  <nav aria-label="Main"><a href="/#buy">Get cards</a><a href="/downloads">Downloads</a><a href="/developers">Developers</a><a href="/fund">Fund</a></nav>
-  <span class="status">Experimental prototype</span>
+<!-- site header -->
+<a class="site-skip" href="#main">Skip to main content</a>
+<header class="site-mast">
+  <div class="site-shell-inner">
+    <div class="site-bar">
+      <a class="site-brand" href="/" aria-label="Fedimint Card home"><span class="site-chip" aria-hidden="true"></span><span><strong>fedimint</strong>card</span></a>
+      <nav class="site-desktop" aria-label="Main"><a href="/downloads">Downloads</a> <a href="/#buy">Get cards</a> <a href="/community">Community</a> <a href="/developers">Developers</a> <a href="/fund">Fund</a> <a href="/support" aria-current="page">Support</a></nav>
+      <a class="site-shortcut" href="/downloads">Downloads</a>
+    </div>
+    <details class="site-menu">
+      <summary>Menu<span class="site-chevron" aria-hidden="true"></span></summary>
+      <nav aria-label="Main"><a href="/#buy">Get cards</a> <a href="/community">Community</a> <a href="/developers">Developers</a> <a href="/fund">Fund</a> <a href="/support" aria-current="page">Support</a></nav>
+    </details>
+  </div>
 </header>
+<!-- end site header -->
 
-<main class="doc">
-<p class="eyebrow">Experimental / Support</p>
-<h1>Get help</h1>
-<p class="lede">Answers, email and where to report problems.</p>
-<ul class="facts" aria-label="At a glance"><li>hi@fedimintcard.org</li><li>GitHub Issues</li></ul>
+<main class="help-page" id="main" tabindex="-1">
+  <div class="help-cover">
+    <div class="help-intro">
+      <h1>Card support</h1>
+      <p class="help-lead">Get help with a payment, your till, or the cards you issue for your federation.</p>
+    </div>
+    <aside class="help-contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Email the team</h2>
+      <p>Tell us which card, reader or phone you used and what happened. Keep seed phrases, PINs and card secrets private.</p>
+      <a class="help-primary" href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a>
+    </aside>
+  </div>
 
-<section>
-  <h2>Common answers</h2>
-  <ul>
-    <li><a href="/downloads">Downloads</a> has the Android POS app, StartOS packages and Docker installation guide for Card 4.0.</li>
-    <li>The <a href="/#how">home page</a> and its film show how a card is loaded, how it pays at a till and what the federation does.</li>
-    <li><a href="/#risks">Risks to know</a> covers what can go wrong while the card is a prototype.</li>
-    <li>The <a href="https://github.com/fedimintcard/fedimintcard">source repository</a> has the applet, the host code and the till, with their documents.</li>
-  </ul>
-</section>
-
-<section>
-  <h2>Email</h2>
-  <p>Write to <a href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a> for help or with anything else. Say which card, reader or phone you use and what happened. Leave out seed phrases, PINs and card secrets.</p>
-</section>
-
-<section>
-  <h2>Questions and bugs</h2>
-  <p>Report a bug or ask a question as a <a href="https://github.com/fedimintcard/fedimintcard/issues">GitHub issue</a>, where the answer helps the next person too.</p>
-</section>
-
-<section>
-  <h2>Security, conduct and privacy</h2>
-  <ul>
-    <li>Report a security problem privately through a <a href="https://github.com/fedimintcard/fedimintcard/security/advisories/new">GitHub security advisory</a> or to hi@fedimintcard.org, as the <a href="https://github.com/fedimintcard/.github/blob/main/SECURITY.md">security policy</a> asks.</li>
-    <li>Report a code of conduct problem to hi@fedimintcard.org. The <a href="https://github.com/fedimintcard/.github/blob/main/CODE_OF_CONDUCT.md">code of conduct</a> explains how reports are handled.</li>
-    <li>Send privacy requests to hi@fedimintcard.org. The <a href="/privacy">privacy policy</a> explains what we hold.</li>
-  </ul>
-</section>
+  <section class="help-split" aria-labelledby="answers-title">
+    <h2 id="answers-title">Common questions</h2>
+    <nav class="help-rows" aria-labelledby="answers-title">
+      <a href="/downloads"><span>Where can I get the apps or till?<small>Card 4.0 downloads and installation</small></span></a>
+      <a href="/#how"><span>How does a card payment work?<small>Loading, paying and settling with the federation</small></span></a>
+      <a href="/#risks"><span>What are the risks of using a card?<small>Money on the card, offline payments and lost cards</small></span></a>
+      <a href="https://github.com/fedimintcard/fedimintcard"><span>Where is the source code?<small>Applet, host software and till documentation</small></span></a>
+    </nav>
+  </section>
+  <section class="help-split" aria-labelledby="report-title">
+    <h2 id="report-title">Report a problem</h2>
+    <div class="help-reports">
+      <div><h3>Questions and bugs</h3><p><a href="https://github.com/fedimintcard/fedimintcard/issues">Open a GitHub issue</a> to ask a public question or report a bug.</p></div>
+      <div><h3>Security</h3><p><a href="https://github.com/fedimintcard/fedimintcard/security/advisories/new">Send a private security report</a> or <a href="mailto:hi@fedimintcard.org">email us</a>. The <a href="https://github.com/fedimintcard/.github/blob/main/SECURITY.md">security policy</a> explains the process.</p></div>
+      <div><h3>Conduct</h3><p><a href="mailto:hi@fedimintcard.org">Email us about a conduct concern</a>. The <a href="https://github.com/fedimintcard/.github/blob/main/CODE_OF_CONDUCT.md">code of conduct</a> explains how we handle reports.</p></div>
+      <div><h3>Privacy</h3><p><a href="mailto:hi@fedimintcard.org">Send a privacy request</a> or read <a href="/privacy">what information we hold</a>.</p></div>
+    </div>
+  </section>
 </main>
 
-<footer>
-  <p>Fedimint Card is an independent open source project built on the Fedimint protocol, released under the <a href="https://github.com/fedimintcard/fedimintcard/blob/main/LICENSE">MIT License</a>. Contact: <a href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a></p>
-  <nav aria-label="Site"><a href="/#risks">Risks</a><a href="/community">Communities</a><a href="/developers">Developers</a><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="https://github.com/fedimintcard">GitHub</a></nav>
+<!-- site footer -->
+<footer class="site-foot">
+  <div class="site-shell-inner">
+    <div class="site-foot-top">
+      <a class="site-brand" href="/" aria-label="Fedimint Card home"><span class="site-chip" aria-hidden="true"></span><span><strong>fedimint</strong>card</span></a>
+      <nav aria-label="Footer"><a href="/downloads">Downloads</a> <a href="/#buy">Get cards</a> <a href="/community">Community</a> <a href="/developers">Developers</a> <a href="/fund">Fund</a> <a href="/support" aria-current="page">Support</a> <a href="/privacy">Privacy</a></nav>
+    </div>
+    <div class="site-foot-meta">
+      <p>Independent open source software built on Fedimint.</p>
+      <nav aria-label="Project information"><a href="/#risks">Experimental software</a> <a href="https://github.com/fedimintcard">GitHub</a> <a href="https://github.com/fedimintcard/fedimintcard/blob/main/LICENSE">MIT license</a> <a href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a></nav>
+    </div>
+  </div>
 </footer>
+<!-- end site footer -->
 
 </div>
 </body>
