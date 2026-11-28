@@ -3,7 +3,7 @@
 The website for Fedimint Card, an experimental JavaCard that holds the spend keys for
 Fedimint ecash notes and pays by tap.
 
-The seven public pages and the 404 page are static HTML in `dist/`. Downloads and Fund also use JavaScript for their interactive controls. Edit the shared header and footer in `scripts/navigation.html`, then run `python3 scripts/sync-navigation.py`. Use `python3 scripts/sync-navigation.py --check` to check all eight copies.
+The eight public pages and the 404 page are static HTML in `dist/`. Downloads and Fund also use JavaScript for their interactive controls. Edit the shared header and footer in `scripts/navigation.html`, then run `python3 scripts/sync-navigation.py`. Use `python3 scripts/sync-navigation.py --check` to check all nine copies.
 
 It is served by a
 Cloudflare Worker with static assets (`wrangler.jsonc`). `worker.js` runs only for `/film/*`: it
