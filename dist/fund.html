@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fund the work · Fedimint Card</title>
-<meta name="description" content="What a donation to Fedimint Card pays for, how to send one, and where every sat went.">
+<meta name="description" content="What a donation to Fedimint Card pays for, how to send one, and the public gift ledger.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0B1530">
 <link rel="canonical" href="https://fedimintcard.org/fund">
@@ -14,34 +14,49 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fedimintcard.org/fund">
 <meta property="og:title" content="Fund the work · Fedimint Card">
-<meta property="og:description" content="What a donation to Fedimint Card pays for, how to send one, and where every sat went.">
+<meta property="og:description" content="What a donation to Fedimint Card pays for, how to send one, and the public gift ledger.">
 <meta property="og:image" content="https://fedimintcard.org/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/Figtree-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=4">
-<link rel="stylesheet" href="/assets/fund.css">
+<link rel="stylesheet" href="/assets/site.css?v=5">
+<link rel="stylesheet" href="/assets/fund.css?v=2">
 <link rel="preconnect" href="https://donate.islandbitcoin.com" crossorigin>
+<link rel="stylesheet" href="/assets/navigation.css?v=1">
 </head>
 <body>
 <div class="wrap">
 
-<header class="top">
-  <a class="lock" href="/" aria-label="Fedimint Card home"><img src="/assets/mark.svg" alt="" width="34" height="26"><span><b>fedimint</b>card</span></a>
-  <nav aria-label="Main"><a href="/#buy">Get cards</a><a href="/downloads">Downloads</a><a href="/developers">Developers</a><a href="/fund" aria-current="page">Fund</a></nav>
-  <span class="status">Experimental prototype</span>
+<!-- site header -->
+<a class="site-skip" href="#main">Skip to main content</a>
+<header class="site-mast">
+  <div class="site-shell-inner">
+    <div class="site-bar">
+      <a class="site-brand" href="/" aria-label="Fedimint Card home"><span class="site-chip" aria-hidden="true"></span><span><strong>fedimint</strong>card</span></a>
+      <nav class="site-desktop" aria-label="Main"><a href="/downloads">Downloads</a> <a href="/#buy">Get cards</a> <a href="/community">Community</a> <a href="/developers">Developers</a> <a href="/fund" aria-current="page">Fund</a> <a href="/support">Support</a></nav>
+      <a class="site-shortcut" href="/downloads">Downloads</a>
+    </div>
+    <details class="site-menu">
+      <summary>Menu<span class="site-chevron" aria-hidden="true"></span></summary>
+      <nav aria-label="Main"><a href="/#buy">Get cards</a> <a href="/community">Community</a> <a href="/developers">Developers</a> <a href="/fund" aria-current="page">Fund</a> <a href="/support">Support</a></nav>
+    </details>
+  </div>
 </header>
+<!-- end site header -->
 
-<main id="main" class="fund">
+<main id="main" class="fund" tabindex="-1">
   <div class="fund-hero">
     <div class="fund-intro">
-      <p class="fund-eyebrow">Experimental / Fund</p>
       <h1>Fund the work</h1>
-      <p class="fund-lede">Fedimint Card is built by a very small team and paid for out of pocket. Gifts pay for development, testing, and security work, and every sat appears in the public ledger on this page.</p>
+      <p class="fund-lede">The team pays for Fedimint Card development out of pocket. Your gift helps the maintainers build, test and review the card software.</p>
+      <nav class="fund-jumps" aria-label="Funding information">
+        <a href="#ledger">View the gift ledger</a>
+        <a href="#grants">Discuss a grant</a>
+      </nav>
     </div>
     <div class="fund-card-wrap">
-<div class="give" data-give data-api="https://donate.islandbitcoin.com" data-site="fedimintcard" data-ecash-default="fedimint" data-contact="hi@fedimintcard.org" data-address="ecashcard@islandbitcoin.com" aria-labelledby="give-title">
+<section class="give" data-give data-api="https://donate.islandbitcoin.com" data-site="fedimintcard" data-ecash-default="fedimint" data-contact="hi@fedimintcard.org" data-address="ecashcard@islandbitcoin.com" aria-label="Send a gift">
   <div class="give-sr" aria-live="polite" data-live></div>
   <div class="give-scan" data-scan role="dialog" aria-label="Scan a QR code" hidden>
     <video class="give-scan-video" data-scan-video playsinline muted></video>
@@ -54,14 +69,16 @@
     <div class="give-head">
       <h2 class="give-title" id="give-title">Send a gift</h2>
       <div class="give-tabs" role="tablist" aria-label="Payment method">
-        <button type="button" role="tab" data-rail="lightning" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.2 2 4.8 13.4h6.1L9.9 22l8.4-11.5h-6.1z"/></svg>Lightning</button>
-        <button type="button" role="tab" data-rail="ecash" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/></svg>eCash</button>
-        <button type="button" role="tab" data-rail="onchain" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></svg>On-chain</button>
+        <button type="button" role="tab" id="give-rail-lightning" data-rail="lightning" aria-controls="give-options" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.2 2 4.8 13.4h6.1L9.9 22l8.4-11.5h-6.1z"/></svg>Lightning</button>
+        <button type="button" role="tab" id="give-rail-ecash" data-rail="ecash" aria-controls="give-options" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/></svg>eCash</button>
+        <button type="button" role="tab" id="give-rail-onchain" data-rail="onchain" aria-controls="give-options" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></svg>On-chain</button>
       </div>
     </div>
+    <p class="give-noscript">Send Lightning directly to <b>ecashcard@islandbitcoin.com</b>. You can also use the BOLT12 offer below.</p>
+    <div id="give-options" role="tabpanel" aria-labelledby="give-rail-lightning">
     <div class="give-kind" role="radiogroup" aria-label="Kind of eCash" data-ecash-kinds hidden>
-      <button type="button" role="radio" data-kind="cashu" aria-checked="true">Cashu</button>
-      <button type="button" role="radio" data-kind="fedimint" aria-checked="false">Fedimint</button>
+      <button type="button" role="radio" data-kind="cashu" aria-checked="false" tabindex="-1">Cashu</button>
+      <button type="button" role="radio" data-kind="fedimint" aria-checked="true">Fedimint</button>
     </div>
     <div class="give-fm" data-fm hidden>
       <label class="give-label" for="give-fm-notes">Fedimint eCash notes</label>
@@ -75,8 +92,8 @@
     <div data-amount-area>
     <p class="give-label" id="give-amount-label">Amount in sats</p>
     <div class="give-amounts" role="radiogroup" aria-labelledby="give-amount-label">
-      <button type="button" class="give-chip" role="radio" aria-checked="false" data-sats="2100" aria-label="2,100 sats"><b>2,100</b><span data-usd>about $1.59</span></button><button type="button" class="give-chip" role="radio" aria-checked="true" data-sats="21000" aria-label="21,000 sats"><b>21,000</b><span data-usd>about $16</span></button><button type="button" class="give-chip" role="radio" aria-checked="false" data-sats="100000" aria-label="100,000 sats"><b>100,000</b><span data-usd>about $76</span></button><button type="button" class="give-chip" role="radio" aria-checked="false" data-sats="500000" aria-label="500,000 sats"><b>500,000</b><span data-usd>about $379</span></button><button type="button" class="give-chip" role="radio" aria-checked="false" data-sats="2100000" aria-label="2,100,000 sats"><b>2,100,000</b><span data-usd>about $1,593</span></button>
-      <button type="button" class="give-chip" role="radio" aria-checked="false" data-other><b>Other</b><span>Any amount</span></button>
+      <button type="button" class="give-chip" role="radio" aria-checked="false" tabindex="-1" data-sats="2100" aria-label="2,100 sats"><b>2,100</b><span data-usd></span></button><button type="button" class="give-chip" role="radio" aria-checked="true" data-sats="21000" aria-label="21,000 sats"><b>21,000</b><span data-usd></span></button><button type="button" class="give-chip" role="radio" aria-checked="false" tabindex="-1" data-sats="100000" aria-label="100,000 sats"><b>100,000</b><span data-usd></span></button><button type="button" class="give-chip" role="radio" aria-checked="false" tabindex="-1" data-sats="500000" aria-label="500,000 sats"><b>500,000</b><span data-usd></span></button><button type="button" class="give-chip" role="radio" aria-checked="false" tabindex="-1" data-sats="2100000" aria-label="2,100,000 sats"><b>2,100,000</b><span data-usd></span></button>
+      <button type="button" class="give-chip" role="radio" aria-checked="false" tabindex="-1" data-other><b>Other</b><span>Choose amount</span></button>
     </div>
     <div class="give-custom" data-custom hidden>
       <label class="give-field"><input data-custom-input id="give-custom-amount" name="amount" type="text" inputmode="numeric" pattern="[0-9]*" placeholder="Amount" aria-label="Amount in sats" autocomplete="off"><span>sats</span></label>
@@ -84,10 +101,10 @@
     </div>
     <p class="give-hint" data-ecash-hint hidden>Cashu eCash from any mint. Your wallet pays a request on the next step, or you paste a token.</p>
     <p class="give-hint" data-onchain-hint hidden>On-chain fees make small gifts costly. Lightning suits amounts under 100,000 sats.</p>
-    <button type="button" class="give-cta" data-continue><span><span data-continue-label>Continue with 21,000 sats</span><br><small data-continue-usd>about $16</small></span><span class="arrow"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+    <button type="button" class="give-cta" data-continue><span><span data-continue-label>Continue with 21,000 sats</span><small data-continue-usd></small></span><span class="arrow"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></button>
+    </div>
     </div>
     <p class="give-fine">Gifts go directly to the maintainers, toward work on Fedimint Card. They buy no goods, services, or equity, and they are not tax deductible.</p>
-    <noscript><p class="give-noscript">This card needs JavaScript. Any Lightning wallet can still pay <b>ecashcard@islandbitcoin.com</b>.</p></noscript>
     <details class="give-more">
       <summary>Pay from your wallet directly</summary>
       <div class="give-rows">
@@ -155,47 +172,57 @@
       <div class="give-actions"><a class="give-btn primary" data-thanks-name href="mailto:hi@fedimintcard.org">Add your name</a><button type="button" class="give-btn" data-again>Give again</button></div>
     </div>
   </div>
-</div>
+</section>
 </div>
     <div class="fund-proof">
       <dl class="fund-stats">
-        <div><dt>Raised so far</dt><dd><span data-raised>0</span> sats<small data-raised-usd></small></dd></div>
-        <div><dt>Gifts</dt><dd data-gifts>0</dd></div>
+        <div><dt>Shared ledger total</dt><dd><span data-raised>…</span> sats<small data-raised-usd></small></dd></div>
+        <div><dt>Gifts recorded</dt><dd data-gifts>…</dd></div>
       </dl>
-      <ul class="fund-promise"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.2 2 4.8 13.4h6.1L9.9 22l8.4-11.5h-6.1z"/></svg><span><b>Any wallet works.</b> Pay by Lightning, BOLT12, Cashu or Fedimint eCash, or on-chain from the wallet you already use.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span><b>Every gift is public.</b> Amounts and dates appear in the ledger below. Names appear only when you ask.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg><span><b>The code stays open.</b> Everything funded here ships under the MIT license.</span></li></ul>
+      <ul class="fund-promise"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.2 2 4.8 13.4h6.1L9.9 22l8.4-11.5h-6.1z"/></svg><span><b>Ways to give.</b> Send Lightning, use a BOLT12 offer, give Cashu or Fedimint ecash, or send bitcoin on-chain.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span><b>A shared ledger.</b> Fedimint Card and Cashu Card publish gift amounts and dates together. Names appear only on request.</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m8 7-5 5 5 5M16 7l5 5-5 5"/></svg><span><b>The code stays open.</b> Everything funded here ships under the MIT license.</span></li></ul>
     </div>
   </div>
 
   <section class="fund-section" id="ledger" aria-labelledby="ledger-title">
-    <div class="side"><p class="kicker">01 / The receipts</p><h2 id="ledger-title">Where it went</h2>
-      <p>Every gift, newest first.</p></div>
-    <div class="ledger-wrap"><table class="ledger"><thead><tr><th>Date</th><th>Amount</th><th>Via</th></tr></thead>
-      <tbody data-ledger><tr><td class="empty" colspan="3">No gifts yet.</td></tr></tbody></table></div>
+    <div class="side"><h2 id="ledger-title">Gift ledger</h2>
+      <p>Recent gifts to Fedimint Card and Cashu Card, newest first.</p></div>
+    <div class="ledger-wrap"><table class="ledger" aria-labelledby="ledger-title"><thead><tr><th scope="col">Project and date</th><th scope="col">Amount</th><th scope="col">Method</th></tr></thead>
+      <tbody data-ledger><tr><td class="empty" colspan="3">Gift history is unavailable.</td></tr></tbody></table><noscript><p class="ledger-noscript">Enable JavaScript to see recent gifts.</p></noscript></div>
   </section>
 
   <section class="fund-section" id="grants" aria-labelledby="grants-title">
-    <div class="side"><p class="kicker">02 / Larger gifts</p><h2 id="grants-title">Grants and larger gifts</h2></div>
+    <div class="side"><h2 id="grants-title">Grants and larger gifts</h2></div>
     <div class="fund-contact">
-      <p>Foundations and companies that want to fund a specific piece of work, such as an independent security review, can write to us. We send a one-page scope with the deliverable, the reviewer or vendor, the timeline, and what gets published at the end. Reviews and test reports funded this way are published in full in the repository.</p>
-      <a class="give-cta" href="mailto:hi@fedimintcard.org?subject=Funding%20Fedimint%20Card"><span>Write to hi@fedimintcard.org</span><span class="arrow"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
+      <p>Foundations and companies can fund a specific piece of work, such as an independent security review. We send a one-page scope naming the deliverable, who will do the work, the timeline and what we will publish. Funded reviews and test reports appear in full in the repository.</p>
+      <a class="give-cta" href="mailto:hi@fedimintcard.org?subject=Funding%20Fedimint%20Card"><span>Email the maintainers</span><span class="arrow"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></a>
       <p class="thanks-to">The work so far was carried by grants from The Reynolds Foundation and the Human Rights Foundation under Project Island Resilience, and by Flash and Island Bitcoin.</p>
     </div>
   </section>
 
   <section class="fund-section" id="other" aria-labelledby="other-title">
-    <div class="side"><p class="kicker">03 / Beyond sats</p><h2 id="other-title">Other ways to help</h2>
-      <p>Gifts pay for time on the work. Scrutiny, code, and real use in the field help just as much.</p></div>
-    <ul class="helps"><li><a href="https://github.com/fedimintcard/fedimintcard"><b>Break it</b><span>Audit the applet, host, and registry, and report what you find through a GitHub security advisory or to hi@fedimintcard.org.</span></a></li><li><a href="/developers"><b>Build on it</b><span>Port the till, add card support to a wallet, or harden the registry. The developer page has the parts and the payment flow.</span></a></li><li><a href="/support"><b>Issue cards</b><span>Run cards on your own federation with a till and the Setup app, load small amounts, and tell us what fails.</span></a></li><li><a href="https://github.com/fedimintcard/fedimintcard/issues"><b>Talk about it</b><span>Questions and ideas go in GitHub issues.</span></a></li></ul>
+    <div class="side"><h2 id="other-title">Other ways to help</h2>
+      <p>Gifts pay for time on the work. You can also review the code or try cards in your own community.</p></div>
+    <ul class="helps"><li><a href="https://github.com/fedimintcard/fedimintcard"><b>Review the code</b><span>Audit the applet, host, and registry, and report what you find through a GitHub security advisory or to hi@fedimintcard.org.</span></a></li><li><a href="/developers"><b>Build on it</b><span>Port the till, add card support to a wallet, or harden the registry. The developer page has the parts and the payment flow.</span></a></li><li><a href="/support"><b>Issue cards</b><span>Run cards on your own federation with a till and the Setup app, load small amounts, and tell us what fails.</span></a></li><li><a href="https://github.com/fedimintcard/fedimintcard/issues"><b>Discuss an idea</b><span>Questions and ideas go in GitHub issues.</span></a></li></ul>
   </section>
 </main>
 
-<footer>
-  <p>Fedimint Card is an independent open source project built on the Fedimint protocol, released under the <a href="https://github.com/fedimintcard/fedimintcard/blob/main/LICENSE">MIT License</a>. Contact: <a href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a></p>
-  <nav aria-label="Site"><a href="/#risks">Risks</a><a href="/community">Communities</a><a href="/developers">Developers</a><a href="/support">Support</a><a href="/fund">Fund</a><a href="/privacy">Privacy</a><a href="https://github.com/fedimintcard">GitHub</a></nav>
+<!-- site footer -->
+<footer class="site-foot">
+  <div class="site-shell-inner">
+    <div class="site-foot-top">
+      <a class="site-brand" href="/" aria-label="Fedimint Card home"><span class="site-chip" aria-hidden="true"></span><span><strong>fedimint</strong>card</span></a>
+      <nav aria-label="Footer"><a href="/downloads">Downloads</a> <a href="/#buy">Get cards</a> <a href="/community">Community</a> <a href="/developers">Developers</a> <a href="/fund" aria-current="page">Fund</a> <a href="/support">Support</a> <a href="/privacy">Privacy</a></nav>
+    </div>
+    <div class="site-foot-meta">
+      <p>Independent open source software built on Fedimint.</p>
+      <nav aria-label="Project information"><a href="/#risks">Experimental software</a> <a href="https://github.com/fedimintcard">GitHub</a> <a href="https://github.com/fedimintcard/fedimintcard/blob/main/LICENSE">MIT license</a> <a href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a></nav>
+    </div>
+  </div>
 </footer>
+<!-- end site footer -->
 
 </div>
 <script src="/assets/qrcode.js" defer></script>
-<script src="/assets/give.js" defer></script>
+<script src="/assets/give.js?v=2" defer></script>
 </body>
 </html>

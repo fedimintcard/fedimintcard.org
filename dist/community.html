@@ -20,16 +20,28 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/Figtree-Variable.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/community.css?v=1">
+<link rel="stylesheet" href="/assets/community.css?v=2">
+<link rel="stylesheet" href="/assets/navigation.css?v=1">
 </head>
 
-<body>
-<a class="skip" href="#main">Skip to community guide</a>
-<header class="mast"><div class="rail mast-inner">
-  <a class="wordmark" href="/" aria-label="Fedimint Card home"><img src="/assets/mark-on-paper.svg" width="33" height="26" alt=""><span><strong>fedimint</strong>card</span></a>
-  <nav aria-label="Main"><a href="/#buy">Get cards</a><a href="/downloads">Downloads</a><a href="/developers">Developers</a><a href="/fund">Fund</a></nav>
-</div></header>
-<main id="main" class="rail">
+<body class="shell-paper">
+<!-- site header -->
+<a class="site-skip" href="#main">Skip to main content</a>
+<header class="site-mast">
+  <div class="site-shell-inner">
+    <div class="site-bar">
+      <a class="site-brand" href="/" aria-label="Fedimint Card home"><span class="site-chip" aria-hidden="true"></span><span><strong>fedimint</strong>card</span></a>
+      <nav class="site-desktop" aria-label="Main"><a href="/downloads">Downloads</a> <a href="/#buy">Get cards</a> <a href="/community" aria-current="page">Community</a> <a href="/developers">Developers</a> <a href="/fund">Fund</a> <a href="/support">Support</a></nav>
+      <a class="site-shortcut" href="/downloads">Downloads</a>
+    </div>
+    <details class="site-menu">
+      <summary>Menu<span class="site-chevron" aria-hidden="true"></span></summary>
+      <nav aria-label="Main"><a href="/#buy">Get cards</a> <a href="/community" aria-current="page">Community</a> <a href="/developers">Developers</a> <a href="/fund">Fund</a> <a href="/support">Support</a></nav>
+    </details>
+  </div>
+</header>
+<!-- end site header -->
+<main id="main" class="rail" tabindex="-1">
   <div class="cover">
     <div class="cover-intro">
       <p class="edition">Card 4.0 <span aria-hidden="true">/</span> Community guide</p>
@@ -40,7 +52,7 @@
     <figure class="film">
       <a class="film-link" href="/film/fedimint-card-pos-demo.mp4" aria-label="Watch the Fedimint Card prototype payment demo">
         <img src="/assets/community-pilot.webp" alt="A hand holds a chip card to a phone displaying 25 sats." width="720" height="480" fetchpriority="high">
-        <span class="film-caption"><span class="play" aria-hidden="true"></span><span>Watch a card payment<small>Prototype demo</small></span></span>
+        <span class="film-caption"><span class="play" aria-hidden="true"></span><span>Watch a card payment<small>Prototype demo · 1 min 41 sec</small></span></span>
       </a>
     </figure>
   </div>
@@ -96,7 +108,7 @@
     <li><details><summary>Give the holder a card and PIN</summary><p>Use a ready-made card or tap a blank card in Setup. Each card creates its keys on the chip. Give the holder their card and its PIN of 4 to 8 digits.</p></details></li>
     <li><details><summary>Top up the card</summary><p>Read the card in POS, choose <strong>Top up card</strong>, enter an amount in sats and tap <strong>Review top-up</strong>. Check the card credit, fee and total. Choose <strong>Show payment QR</strong>, pay the Lightning invoice once, then tap the card to load the quoted amount.</p></details></li>
     <li><details><summary>Take a payment</summary><p>In POS, choose <strong>Charge card</strong> and enter the price. The holder enters their PIN on the merchant’s phone and taps the card. Check the result on the phone before starting another sale.</p></details></li>
-    <li><details><summary>Reconcile the day’s sales</summary><p>Reconnect any phones used offline so queued payments can settle. Check the sales and wallet balance in till admin, confirm the phones have finished syncing, and follow the <a href="/downloads#till">backup instructions for your till</a>.</p></details></li>
+    <li><details><summary>Reconcile the day’s sales</summary><p>Reconnect any phones used offline so queued payments can settle. Check the sales and wallet balance in till admin, confirm the phones have finished syncing, and follow the <a href="/downloads#till-backup">backup instructions for your till</a>.</p></details></li>
   </ol>
 </section>
 
@@ -112,7 +124,7 @@
       <p>The registry can see card balances. Load the card through POS. The Fedi wallet app cannot write a top-up to the card. <a href="/privacy">Read about card privacy</a>.</p>
     </article>
     <article><h3>What merchants should know</h3>
-      <p>The apps are in beta. The notes on a card limit which amounts it can pay. Top-ups round to amounts the card can hold, so check the quoted credit with the holder.</p>
+      <p>Check <a href="/downloads#pos">POS availability for your phone</a> before the pilot. The notes on a card limit which amounts it can pay. Top-ups round to amounts the card can hold, so check the quoted credit with the holder.</p>
       <p>Offline sales settle after the phone reconnects. The project’s <a href="/#risks">pilot risk guide</a> covers settlement and the limits of testing.</p>
     </article>
   </div>
@@ -124,9 +136,19 @@
 </section>
 
 </main>
-<footer class="footer"><div class="rail foot-inner">
-  <a class="wordmark" href="/" aria-label="Fedimint Card home"><img src="/assets/mark-on-paper.svg" width="28" height="22" alt=""><span><strong>fedimint</strong>card</span></a>
-  <nav aria-label="Site"><a href="/downloads">Downloads</a><a href="/community" aria-current="page">Communities</a><a href="/fund">Fund</a><a href="/support">Support</a><a href="/privacy">Privacy</a><a href="https://github.com/fedimintcard">GitHub</a></nav>
-</div><div class="rail foot-meta">An independent open source project built on Fedimint. <a href="https://github.com/fedimintcard/fedimintcard/blob/main/LICENSE">MIT license</a></div></footer>
+<!-- site footer -->
+<footer class="site-foot">
+  <div class="site-shell-inner">
+    <div class="site-foot-top">
+      <a class="site-brand" href="/" aria-label="Fedimint Card home"><span class="site-chip" aria-hidden="true"></span><span><strong>fedimint</strong>card</span></a>
+      <nav aria-label="Footer"><a href="/downloads">Downloads</a> <a href="/#buy">Get cards</a> <a href="/community" aria-current="page">Community</a> <a href="/developers">Developers</a> <a href="/fund">Fund</a> <a href="/support">Support</a> <a href="/privacy">Privacy</a></nav>
+    </div>
+    <div class="site-foot-meta">
+      <p>Independent open source software built on Fedimint.</p>
+      <nav aria-label="Project information"><a href="/#risks">Experimental software</a> <a href="https://github.com/fedimintcard">GitHub</a> <a href="https://github.com/fedimintcard/fedimintcard/blob/main/LICENSE">MIT license</a> <a href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a></nav>
+    </div>
+  </div>
+</footer>
+<!-- end site footer -->
 </body>
 </html>
