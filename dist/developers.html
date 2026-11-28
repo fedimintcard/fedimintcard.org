@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Developers · Fedimint Card</title>
-<meta name="description" content="Build for Card 4.0 with the till and registry APIs, the tagged source and a simulated card.">
+<meta name="description" content="Read a Fedimint Card from TypeScript, React Native, Rust, Dart or Flutter. Connect a checkout to a paired till and test with the card simulator.">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#0B1530">
 <link rel="canonical" href="https://fedimintcard.org/developers">
@@ -14,14 +14,14 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://fedimintcard.org/developers">
 <meta property="og:title" content="Developers · Fedimint Card">
-<meta property="og:description" content="Build for Card 4.0 with the till and registry APIs, the tagged source and a simulated card.">
+<meta property="og:description" content="Read a Fedimint Card from TypeScript, React Native, Rust, Dart or Flutter. Connect a checkout to a paired till and test with the card simulator.">
 <meta property="og:image" content="https://fedimintcard.org/assets/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="/assets/fonts/Figtree-Variable.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=4">
-<link rel="stylesheet" href="/assets/dev.v1.css">
+<link rel="stylesheet" href="/assets/dev.v1.css?v=sdks-1">
 </head>
 <body>
 <div class="wrap">
@@ -57,8 +57,46 @@
 </ul>
 
 <div class="dgrid">
-<nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#parts">How the parts fit</a></li><li><a href="#status">Status</a></li><li><a href="#commands">Card compatibility</a></li><li><a href="#payment">A payment, step by step</a></li><li><a href="#till">The till API</a></li><li><a href="#registry">The registry</a></li><li><a href="#code">The code</a></li><li><a href="#try">Try it</a></li><li><a href="#limits">Known limits</a></li><li><a href="#security">Issues and security</a></li></ol></nav>
+<nav class="toc" aria-label="On this page"><p>On this page</p><ol><li><a href="#sdks">Developer libraries</a></li><li><a href="#parts">How the parts fit</a></li><li><a href="#status">Status</a></li><li><a href="#commands">Card compatibility</a></li><li><a href="#payment">A payment, step by step</a></li><li><a href="#till">The till API</a></li><li><a href="#registry">The registry</a></li><li><a href="#code">The code</a></li><li><a href="#try">Try it</a></li><li><a href="#limits">Known limits</a></li><li><a href="#security">Issues and security</a></li></ol></nav>
 <div>
+
+<section class="dsec" id="sdks">
+  <h2>Developer libraries</h2>
+  <p>A reader shows the notes and pending change on a Card 4.x. Use the paired till to check what a customer can spend or to settle a payment.</p>
+  <div class="sdk-list">
+    <article>
+      <h3>TypeScript</h3>
+      <p>Read card balances or connect a checkout to its paired till.</p>
+      <pre><code>npm install fedimintcard</code></pre>
+      <p><a href="https://www.npmjs.com/package/fedimintcard">Package on npm</a> · <a href="https://github.com/fedimintcard/fedimintcard/tree/main/sdks/typescript">TypeScript source</a></p>
+    </article>
+    <article>
+      <h3>React Native</h3>
+      <p>Add a foreground NFC card reader to an iPhone or Android app.</p>
+      <pre><code>npm install fedimintcard fedimintcard-react-native react-native-nfc-manager@^3.17.2</code></pre>
+      <p><a href="https://www.npmjs.com/package/fedimintcard-react-native">Package on npm</a> · <a href="https://github.com/fedimintcard/fedimintcard/tree/main/sdks/react-native">React Native source</a></p>
+    </article>
+    <article>
+      <h3>Rust</h3>
+      <p>Read cards through your own transport. For a USB reader, enable the <code>pcsc</code> feature.</p>
+      <pre><code>cargo add fedimintcard</code></pre>
+      <p><a href="https://crates.io/crates/fedimintcard">Package on crates.io</a> · <a href="https://github.com/fedimintcard/fedimintcard/tree/main/sdks/rust">Rust source</a></p>
+    </article>
+    <article>
+      <h3>Dart</h3>
+      <p>Read card balances or call the paired till from a Dart app.</p>
+      <pre><code>dart pub add fedimintcard</code></pre>
+      <p><a href="https://pub.dev/packages/fedimintcard">Package on pub.dev</a> · <a href="https://github.com/fedimintcard/fedimintcard/tree/main/sdks/dart">Dart source</a></p>
+    </article>
+    <article>
+      <h3>Flutter</h3>
+      <p>Read a card by NFC in a Flutter app for Android or iOS. The adapter includes the Dart reader.</p>
+      <pre><code>flutter pub add fedimintcard_flutter</code></pre>
+      <p><a href="https://pub.dev/packages/fedimintcard_flutter">Package on pub.dev</a> · <a href="https://github.com/fedimintcard/fedimintcard/tree/main/sdks/flutter">Flutter source</a></p>
+    </article>
+  </div>
+  <p><a href="https://github.com/fedimintcard/fedimintcard/tree/main/sdks">Read a card or build a paired checkout</a></p>
+</section>
 
 <section class="dsec" id="parts"><p class="num">01</p><h2>How the parts fit</h2>
   <p>One NFC tap connects the holder's card to a merchant's till. The till does the Fedimint work, and the registry keeps track of each card's notes.</p>
