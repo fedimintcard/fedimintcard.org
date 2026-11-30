@@ -49,7 +49,7 @@
     <div class="help-intro">
       <h1>Privacy policy</h1>
       <p class="help-lead">What fedimintcard.org and the card registry collect, why, and how to reach us about it.</p>
-      <p class="policy-date">Effective <time datetime="2026-11-25">25 November 2026</time></p>
+      <p class="policy-date">Effective <time datetime="2026-11-30">30 November 2026</time></p>
     </div>
     <dl class="policy-summary">
       <div><dt>Operator</dt><dd>Island Bitcoin LLC</dd></div>
@@ -110,6 +110,9 @@
     <section id="tills">
   <h2>Tills, wallets and federations</h2>
   <p>A Fedimint Card keeps its spend keys on its own chip. Tills, wallets and Fedimint federations run by other people follow their own policies. The federation sees the amount and time of each payment.</p>
+  <h3>Your card PIN</h3>
+  <p>When you pay online, the POS phone sends your PIN to the merchant’s paired till. The till can read it and asks the card to check it. HTTPS protects the connection when the till uses an HTTPS address.</p>
+  <p>In Card 4.1, choosing a PIN through POS sends the new PIN to the till. Changing it sends both your current and new PINs. For an offline payment, the phone checks the PIN with the card. The payment record it later sends to the till contains no PIN. The registry receives no PIN during payment or PIN setup or change.</p>
   <p>A merchant's POS phone can take a card payment while it cannot reach the till it is paired with. The phone keeps that payment, with the card's ID, the amount and the card's signatures, in the app's private storage, left out of backups, until it reaches the till again and hands it over. The till then reports the payment to the registry as above.</p>
 </section>
 
@@ -125,7 +128,7 @@
 
     <section id="changes">
   <h2>Changes</h2>
-  <p>Effective 25 November 2026. This revision identifies Island Bitcoin LLC as the operator of the hosted card registry. The version dated 5 November 2026 did not say that a POS phone keeps payments it takes while it cannot reach its till. The version dated 27 October 2026 said we received no data about cards or payments; that stopped being true when the registry began holding card records. When this policy changes, the new version is posted here with its date.</p>
+  <p>This revision explains who receives your card PIN for online and offline payments and for PIN changes. The 25 November 2026 revision identifies Island Bitcoin LLC as the operator of the hosted card registry. The version dated 5 November 2026 did not say that a POS phone keeps payments it takes while it cannot reach its till. The version dated 27 October 2026 said we received no data about cards or payments; that stopped being true when the registry began holding card records. When this policy changes, the new version is posted here with its date.</p>
 </section>
     </div>
   </div>
