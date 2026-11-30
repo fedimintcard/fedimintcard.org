@@ -103,7 +103,7 @@
   <p>The registry keeps the card-management keys it issued. With the card present, those keys allow the applet to be deleted or reinstalled. The encrypted registry backups contain these keys. Older backups can contain records removed from the live registry.</p>
   <p>The registry stores no names, email addresses, phone numbers or PINs. A card ID is tied to a person only if someone makes that link, for example whoever handed you the card.</p>
   <p>An operator who issues cards sees the records of the cards they issued and the payments taken by their tills. A till reads a card's notes, and so its balance, each time the card is tapped there.</p>
-  <p>The registry runs on Cloudflare Workers and saves encrypted backups to Cloudflare R2. When a till requests pairing, the registry uses a hash of its network address to limit requests within an hourly window.</p>
+  <p>The registry runs on Cloudflare Workers and saves encrypted backups to Cloudflare R2. Cloudflare processes network metadata, including the connecting IP address. When a till requests pairing, the registry uses a hash of its network address to limit requests within an hourly window.</p>
   <p>Island Bitcoin LLC keeps a card's records for as long as the card holds value, because the card cannot be spent without them. To have the records of an empty or reset card removed, write to <a href="mailto:hi@fedimintcard.org">hi@fedimintcard.org</a>.</p>
   <p>The project plans to store each card's notes encrypted with a key that only the card can release. Once that ships, the registry will no longer see balances or payment amounts, and this page will say so.</p>
 </section>
